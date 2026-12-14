@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>ماجراجویی هدیه‌های آسمانی، پایه چهارم</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@500;900&display=swap" rel="stylesheet">
+<style>
+:root{--d:#2a160c;--b:#4a2a17;--c:#f6e7c8;--n:#ffc44d;--t:#4dffe1}
+*{box-sizing:border-box;margin:0;padding:0;user-select:none;-webkit-user-select:none;font-family:Vazirmatn,Tahoma,sans-serif}
+html,body{height:100%;overflow:hidden;background:var(--d);color:var(--c)}
+#app{height:100%;max-width:700px;margin:auto;display:flex;flex-direction:column;padding:8px;gap:7px;background:radial-gradient(circle at 50% 30%,#6b3f22,var(--d) 75%)}
+header{display:none;justify-content:space-between;align-items:center;font-size:14px}
+#q{display:none;background:var(--c);color:var(--d);border-radius:14px;padding:8px;text-align:center;font-weight:900;box-shadow:0 5px 0 #a88756,0 0 18px var(--n)}
+#a{flex:1;position:relative;overflow:hidden;border-radius:18px;border:2px solid var(--n);box-shadow:0 0 14px var(--n),inset 0 0 30px #000;background:linear-gradient(#1c0e08,#5a331c 60%,#2a160c);touch-action:none}
+.sky{position:absolute;inset:0;pointer-events:none}
+.m{position:absolute;bottom:28%;width:70%;height:38%;background:linear-gradient(105deg,#a9784b 50%,#6d4327 50%);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.floor{position:absolute;bottom:-12%;left:-50%;width:200%;height:45%;background:repeating-linear-gradient(90deg,transparent 0 38px,#ffc44d55 38px 40px),repeating-linear-gradient(transparent 0 28px,#ffc44d55 28px 30px),#2a160c;transform:perspective(250px) rotateX(48deg);animation:run 1s linear infinite}
+@keyframes run{to{background-position:0 30px,0 30px}}
+.o{position:absolute;transform:translate(-50%,-50%);background:linear-gradient(145deg,#fff6df,#dcb879);color:var(--d);border-radius:14px;padding:8px 10px;font-weight:900;font-size:14px;text-align:center;box-shadow:0 6px 0 #8a5a30,0 0 14px var(--n);white-space:nowrap;touch-action:none;z-index:2}
+.big{font-size:44px;background:none;box-shadow:none;padding:0;filter:drop-shadow(0 0 10px var(--n))}
+.zone{box-shadow:0 0 16px var(--t);background:#3a2013;color:var(--c);border:2px dashed var(--t);z-index:1}
+button{border:0;cursor:pointer;font-weight:900;border-radius:16px;padding:11px 26px;font-size:17px;background:linear-gradient(#ffe2a0,#e09a2d);color:var(--d);box-shadow:0 6px 0 #7c4a13,0 0 20px var(--n)}
+button:active{transform:translateY(4px);box-shadow:0 2px 0 #7c4a13}
+.abs{position:absolute;bottom:10px;left:50%;margin-left:-75px;width:150px;z-index:3}
+#ov{position:absolute;inset:0;z-index:9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:14px;background:#1c0e08e8;overflow:auto}
+h1{font-size:28px;color:var(--c);text-shadow:0 0 12px var(--n),0 4px 0 #7c4a13}
+.les{display:flex;gap:8px;perspective:500px}
+.les div{background:linear-gradient(#7a4a2a,#3a2013);border:2px solid var(--t);border-radius:14px;padding:10px 6px;width:92px;font-size:12px;box-shadow:0 7px 0 #12352f,0 0 14px var(--t);transform:rotateY(14deg);animation:fl 3s ease-in-out infinite alternate}
+.les div b{display:block;font-size:34px}
+@keyframes fl{to{transform:rotateY(-14deg) translateY(-6px)}}
+input[type=text]{width:240px;text-align:center;font-size:17px;padding:11px;border-radius:14px;border:3px solid var(--n);background:var(--c);color:var(--d);box-shadow:0 0 18px var(--n);user-select:text;-webkit-user-select:text}
+footer{display:flex;justify-content:center;gap:12px;padding-bottom:6px}
+#msg{position:absolute;top:45%;width:100%;text-align:center;font-size:22px;font-weight:900;z-index:8;pointer-events:none;text-shadow:0 0 8px #000,0 0 16px var(--n)}
+.line{position:absolute;height:4px;background:var(--t);box-shadow:0 0 10px var(--t);transform-origin:0 50%;pointer-events:none;border-radius:2px}
+input[type=range]{position:absolute;top:58%;left:8%;width:84%;accent-color:#ffc44d;height:40px;direction:ltr}
+#msg{top:38%}
+#msg span{display:inline-block;max-width:88%;padding:10px 18px;border-radius:20px;background:linear-gradient(#fff6df,#f0c875);color:#2a160c;text-shadow:none;font-size:19px;border:3px solid var(--t);box-shadow:0 7px 0 #7c4a13,0 0 25px var(--t);animation:pop .45s cubic-bezier(.3,1.8,.5,1)}
+#msg span.no{border-color:var(--n)}
+@keyframes pop{from{transform:scale(.2) rotateX(70deg)}}
+.stars{font-size:52px;letter-spacing:6px}.stars i{display:inline-block;font-style:normal;animation:pop .6s backwards}
+.cert{border:5px double var(--n);border-radius:22px;padding:18px;background:linear-gradient(#5a331c,#2a160c);box-shadow:0 0 25px var(--n),0 10px 0 #7c4a13;line-height:2}
+.dot{position:absolute;width:9px;height:9px;border-radius:50%;background:var(--t);box-shadow:0 0 8px var(--t);pointer-events:none}
+</style>
+</head>
+<body>
+<div id="app">
+<header><span id="st"></span><span id="hp"></span><span id="sc"></span><button id="mu" style="padding:3px 10px">🔊</button></header>
+<div id="q"></div>
+<div id="a"><div class="sky"><div class="m" style="left:-18%"></div><div class="m" style="right:-15%;height:48%"></div><div class="floor"></div><div style="position:absolute;top:4px;left:10px;font-size:30px">🌙</div><div style="position:absolute;top:30%;right:8px;font-size:30px">🕌</div></div><div id="msg"></div><div id="ov"><h1>ماجراجویی هدیه‌های آسمانی</h1><p>پایه‌ی چهارم، آزمون آذرماه</p><div class="les"><div><b>🏔️</b>نماز در کوهستان</div><div><b>🌘</b>نماز آیات</div><div><b>🕌</b>دیدار دوست</div></div><input type="text" id="nm" maxlength="24" placeholder="نام و نام خانوادگی" autocomplete="off"><button id="go">🚀 شروع ماجرا</button></div></div>
+<footer>
+  <span style="font-size:12px;color:var(--c);background:#4a2a17;border:1px solid var(--t);border-radius:10px;padding:5px 14px;box-shadow:0 4px 0 #12352f,0 0 9px var(--t)">
+    طراح : رسول سهرابلو
+  </span>
+</footer>
+</div>
+<script>
+const $=s=>document.querySelector(s),A=$('#a');
+let ac,muted=false,name='دانش‌آموز',score=0,hp=3,lv=0,gen=0,got=0,need=0,W,H,beat=0,locked=false,base=0;
+/* صدا */
+function tone(f,d=.15,v=.08,type='triangle'){if(!ac||muted)return;const o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(v,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+d);o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+d)}
+function audio(){if(ac){ac.resume();return}const C=window.AudioContext||window.webkitAudioContext;if(!C)return;ac=new C();
+const mel=[294,370,440,494,440,370,330,370,294,440,587,494,440,370,330,294];
+setInterval(()=>{tone(mel[beat%16],.3,.045);if(beat%4==0)tone([147,165,196,147][(beat/4)%4],.6,.07,'sine');if(beat%2)tone(1800,.03,.012,'square');beat++},260)}
+$('#mu').onclick=e=>{muted=!muted;e.target.textContent=muted?'🔇':'🔊'};
+/* ابزارها */
+const mix=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(p=>p[1]);
+function scene(){A.innerHTML='<div class="sky"><div class="m" style="left:-18%"></div><div class="m" style="right:-15%;height:48%"></div><div class="floor"></div><div style="position:absolute;top:4px;left:10px;font-size:30px">🌙</div><div style="position:absolute;top:30%;right:8px;font-size:30px">🕌</div></div><div id="msg"></div>';W=A.clientWidth;H=A.clientHeight}
+function el(html,x,y,cls=''){const e=document.createElement('div');e.className='o '+cls;e.innerHTML=html;A.appendChild(e);put(e,x*W,y*H);return e}
+function put(e,x,y){e.x=x;e.y=y;e.style.left=x+'px';e.style.top=y+'px'}
+function btn(t,fn){const b=document.createElement('button');b.className='abs';b.textContent=t;b.onclick=fn;A.appendChild(b)}
+function loop(fn){const g=gen;(function f(t){if(g!=gen)return;if(!locked)fn(t/1000);requestAnimationFrame(f)})(performance.now())}
+const near=(a,b,r=50)=>Math.abs(a.x-b.x)<r&&Math.abs(a.y-b.y)<r;
+function drag(e,move,up){e.onpointerdown=ev=>{if(locked)return;ev.preventDefault();e.setPointerCapture(ev.pointerId);e.onpointermove=m=>{const r=A.getBoundingClientRect();move(m.clientX-r.left,m.clientY-r.top)};e.onpointerup=e.onpointercancel=()=>{e.onpointermove=e.onpointerup=null;up()}}}
+function line(x1,y1){const l=document.createElement('div');l.className='line';A.appendChild(l);l.to=(x,y)=>{l.style.cssText=`left:${x1}px;top:${y1}px;width:${Math.hypot(x-x1,y-y1)}px;transform:rotate(${Math.atan2(y-y1,x-x1)}rad)`};l.to(x1,y1);return l}
+function hud(){$('#st').textContent=`مرحله ${(lv+1).toLocaleString('fa')} از ۱۰`;$('#hp').textContent='❤️'.repeat(hp);$('#sc').textContent='⭐ '+score.toLocaleString('fa')}
+function say(t,good){const m=$('#msg');if(!m)return;m.innerHTML=`<span class="${good?'':'no'}">${t}</span>`;clearTimeout(m.t);m.t=setTimeout(()=>m.textContent='',3200)}
+function clap(){if(!ac||muted)return;const n=ac.sampleRate*.9,b=ac.createBuffer(1,n,ac.sampleRate),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*(Math.random()<.08?1:.08)*(1-i/n);const o=ac.createBufferSource();o.buffer=b;o.connect(ac.destination);o.start()}
+function burst(){for(let i=0;i<14;i++){const e=el(['⭐','✨','🌟','🌸'][i%4],.5,.45,'big');e.style.cssText+=';font-size:24px;pointer-events:none;z-index:7';const a=i*.45;e.animate([{opacity:1},{marginLeft:Math.cos(a)*150+'px',marginTop:Math.sin(a)*150+'px',opacity:0}],900).onfinish=()=>e.remove()}}
+const PR=['🌟 آفرین','👏 احسنت','💎 عالی بود','🚀 فوق‌العاده‌ای','🏅 ماشاءالله'];
+function ok(info=''){if(locked)return;got++;score+=10;[523,659,784].forEach((f,i)=>setTimeout(()=>tone(f,.2,.18),i*90));say(`${PR[got%5]} ${name} جان!${info?'<br><small>'+info+'</small>':''}`,1);burst();hud();if(got>=need){locked=true;clap();setTimeout(win,1400)}}
+function bad(info=''){if(locked)return;hp--;tone(220,.3,.15);say(`💪 اشکالی ندارد، تو می‌توانی!${info?'<br><small>'+info+'</small>':''}`);hud();if(hp<1){locked=true;setTimeout(()=>over('🌱 نزدیک بود!',`${name} جان، تلاشت ارزشمند است. یک بار دیگر امتحان کن.`,'دوباره تلاش می‌کنم',()=>{score=base;start()}),1200)}}
+function over(t,p,b,fn){const o=document.createElement('div');o.id='ov';o.innerHTML=`<h1>${t}</h1><div>${p}</div><button>${b}</button>`;A.appendChild(o);o.querySelector('button').onclick=fn}
+const stars=n=>'<div class="stars">'+[0,1,2].map(i=>`<i style="animation-delay:${i*.35}s">${i<n?'⭐':'▫️'}</i>`).join('')+'</div>';
+function win(){[523,659,784,1047].forEach((f,i)=>setTimeout(()=>tone(f,.35,.18),i*140));
+const praise=['','تلاشت عالی بود و تسلیم نشدی!','خیلی خوب بازی کردی!','بی‌نقص بود، بدون حتی یک اشتباه!'][hp];
+if(lv<9)over(`🏆 آفرین ${name}!`,`${stars(hp)}<b>${praise}</b><br><br>💡 ${L[lv][2]}`,'مرحله‌ی بعد',()=>{lv++;start()});
+else{clap();over('🎖️ لوح تقدیر',`<div class="cert">تقدیم به دانش‌آموز کوشا<br><h1>${name}</h1>${stars(score>=300?3:2)}هر ۱۰ مرحله را با موفقیت گذراندی<br>امتیاز: ${score.toLocaleString('fa')}<br>به تو افتخار می‌کنیم 🌷</div>`,'بازی از اول',()=>{lv=0;score=0;start()});for(let i=0;i<40;i++){const c=el(['⭐','🎉','🌸','✨'][i%4],Math.random(),-0.1,'big');c.style.fontSize='24px';c.style.pointerEvents='none';c.animate([{top:'-10%',opacity:1},{top:'110%',opacity:0}],2000+Math.random()*2000).onfinish=()=>c.remove()}}}
+const L=[
+['🏔️ در کوهستان آب برای وضو نیست. کدام چیزها پاک‌کننده‌ی تیمم هستند؟',sling,'در تیمم بر خاک، سنگ و شن پاک می‌توان تیمم کرد.'],
+['🎒 کوله‌ی تیمم را پر کن: در چه شرایطی تیمم می‌کنیم؟',bag,'وقتی آب پیدا نمی‌شود، آب برای بدن ضرر دارد یا برای وضو وقت نیست، تیمم می‌کنیم.'],
+['🌘 نماز آیات کی واجب می‌شود؟ سبد را حرکت بده و ۵ نشانه بگیر',basket,'زلزله، خورشیدگرفتگی و ماه‌گرفتگی.'],
+['نماز آیات در هر رکعت چند رکوع دارد؟',dial,'دو رکعت است و هر رکعت ۵ رکوع دارد.'],
+['کارت را به سوی نماز درست بکش',swipe,'نماز صبح و آیات هر دو دو رکعت‌اند، اما تعداد رکوع‌ها فرق دارد.'],
+['🕌 دیدار دوست: از هر کارت سمت راست خطی به جفتش بکش',connect,'امام رضا (ع) امام رئوف است.'],
+['بادکنک‌ها را به ترتیب بترکان تا معنی «کاظم» ساخته شود',balloons,'کاظم یعنی فروبرنده‌ی خشم.'],
+['صدای تلویزیون همسایه بلند است! کبوتر را وقتی درِ درست روشن شد پرواز بده',dove,'با احترام از همسایه خواهش می‌کنیم.'],
+['شهاب‌سنگ‌ها! پیش از رسیدن به زمین، صحیح یا غلط را بزن',judge,'']
+];
+/* صفحه‌ی اول */
+scene();
+A.insertAdjacentHTML('beforeend','<div id="ov"><h1>ماجراجویی هدیه‌های آسمانی</h1><p>پایه‌ی چهارم، آزمون آذرماه</p><div class="les"><div><b>🏔️</b>نماز در کوهستان</div><div><b>🌘</b>نماز آیات</div><div><b>🕌</b>دیدار دوست</div></div><input type="text" id="nm" maxlength="24" placeholder="نام و نام خانوادگی" autocomplete="off"><button id="go">🚀 شروع ماجرا</button></div>');
+$('#nm').oninput=()=>{audio();tone(1200+Math.random()*500,.04,.12,'square')};
+$('#go').onclick=()=>{audio();const v=$('#nm').value.trim();if(!v){$('#nm').placeholder='اول نامت را بنویس ✍️';$('#nm').focus();return}name=v.replace(/[<>&]/g,'');$('header').style.display='flex';$('#q').style.display='block';A.onpointermove=A.onpointerdown=null;start()};
+/* پاک‌کردن کنترل سبد هنگام تغییر مرحله */
+const _s=start;start=function(){A.onpointermove=A.onpointerdown=A.onpointerup=A.onpointercancel=null;_s()};
+
+/* ---------- MINI GAMES ---------- */
+function sling(){need=3;const ox=W/2,oy=H*.72;
+const T=mix([['🟤<br>خاک',1],['🪨<br>سنگ',1],['⏳<br>شن',1],['🧶<br>فرش',0],['🪵<br>چوب',0],['🍃<br>برگ',0]]).map((d,i)=>{const e=el(d[0],.18+(i%3)*.32,i<3?.14:.37);e.ok=d[1];e.n=d[0].split('<br>')[1];e.style.width=W*.24+'px';e.by=e.y;return e});
+const l1=line(ox-38,oy),l2=line(ox+38,oy);el('🪵',(ox-38)/W,.76,'big');el('🪵',(ox+38)/W,.76,'big');
+const s=el('❄️',.5,.72,'big');s.style.fontSize='52px';const dots=[...Array(9)].map(()=>{const d=document.createElement('div');d.className='dot';d.hidden=true;A.appendChild(d);return d});
+const aim=el('🎯',.5,.5,'big');aim.hidden=true;aim.style.pointerEvents='none';
+const tip=el('👇 بکش و رها کن',.5,.92,'zone');let from=null,v=null,px=0,py=0;
+const band=()=>{l1.to(s.x,s.y);l2.to(s.x,s.y)},reset=()=>{v=null;px=py=0;put(s,ox,oy);band()};reset();
+const at=e=>{const r=A.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+A.onpointerdown=e=>{if(v||locked)return;from=at(e);A.setPointerCapture(e.pointerId);tip.hidden=true};
+A.onpointermove=e=>{if(!from)return;const[x,y]=at(e);px=x-from[0];py=Math.max(0,y-from[1]);const k=Math.min(1,90/(Math.hypot(px,py)||1));px*=k;py*=k;put(s,ox+px,oy+py);band();put(aim,ox-px*5,oy-py*5);aim.hidden=py<20;dots.forEach((d,i)=>{d.hidden=py<20;const n=(i+1)*.5;d.style.left=ox-px*n+'px';d.style.top=oy-py*n+'px'})};
+A.onpointerup=A.onpointercancel=()=>{if(!from)return;from=null;dots.forEach(d=>d.hidden=true);aim.hidden=true;if(py<20){reset();return}v=[-px*5/24,-py*5/24,24];put(s,ox,oy);band();tone(400,.2,.15)};
+loop(t=>{T.forEach((e,i)=>put(e,e.x,e.by+Math.sin(t*2+i)*6));if(!v)return;put(s,s.x+v[0],s.y+v[1]);if(--v[2])return;const h=T.find(e=>e.isConnected&&near(e,s,52));
+if(h){if(h.ok){h.remove();ok(`روی ${h.n} پاک می‌شود تیمم کرد.`)}else bad(`روی ${h.n} نمی‌شود تیمم کرد.`)}reset()})}
+
+function bag(){need=3;const z=el('<span style="font-size:60px">🎒</span><br>کوله‌ی تیمم',.5,.8,'zone');
+mix([['آب پیدا نمی‌شود',1],['آب برای بدن ضرر دارد',1],['برای وضو وقت نیست',1],['هوا آفتابی است',0],['حوصله‌ی وضو ندارم',0]]).forEach((d,i)=>{const e=el(d[0],.2+(i%3)*.3,.2+(i>2?.25:0));e.ok=d[1];drag(e,x=>{put(e,x,e.y)},()=>{if(near(e,z,60)){if(e.ok){e.remove();ok()}else bad()}put(e,e.x,e.y)})})}
+
+function basket(){need=5;const k=el('🧺',.5,.85,'big');const mv=e=>put(k,e.clientX-A.getBoundingClientRect().left,k.y);A.onpointermove=A.onpointerdown=mv;
+const list=[['🌍 زلزله',1],['🌘 خورشیدگرفتگی',1],['🌕 ماه‌گرفتگی',1],['🌧️ باران',0],['🌈 رنگین‌کمان',0],['🍃 نسیم',0]];let f=null,q=[];
+loop(()=>{if(!f){if(!q.length)q=mix(list);const d=q.pop();f=el(d[0],.2+Math.random()*.6,.02);f.good=d[1]}put(f,f.x,f.y+H/230);if(near(f,k,55)){f.good?ok():bad();f.remove();f=null}else if(f.y>H){f.remove();f=null}})}
+
+function dial(){need=1;el('🕌 نماز آیات، هر رکعت',.5,.15);const n=el('۰',.5,.35,'big');n.style.color='#4dffe1';n.style.fontSize='80px';el('اهرم را بکش و رکوع‌ها را تنظیم کن',.5,.5,'zone');
+const r=document.createElement('input');r.type='range';r.min=0;r.max=10;r.value=0;A.appendChild(r);r.oninput=()=>{n.textContent=(+r.value).toLocaleString('fa');tone(300+r.value*60,.08,.15)};btn('🚀 پرتاب',()=>+r.value==5?ok():bad())}
+
+function swipe(){need=4;el('⬅️<br>نماز آیات',.15,.45,'zone');el('➡️<br>نماز صبح',.85,.45,'zone');
+const q=mix([['هر رکعت<br>۱ رکوع',1],['هر رکعت<br>۵ رکوع',0],['هنگام<br>زلزله',0],['پیش از<br>طلوع آفتاب',1]]);
+(function next(){const d=q.pop();if(!d)return;const e=el(d[0],.5,.45);e.style.padding='30px 16px';e.style.zIndex=4;drag(e,x=>{put(e,x,e.y);e.style.rotate=(x-W/2)/12+'deg'},()=>{const dx=e.x-W/2;if(Math.abs(dx)>W*.18){if((dx>0?1:0)==d[1]){e.remove();ok();next();return}bad()}put(e,W/2,e.y);e.style.rotate='0deg'})})()}
+
+function connect(){need=4;const P=[['امام رضا (ع)','لقب: رئوف'],['امام کاظم (ع)','امام هفتم'],['حرم امام حسین (ع)','شهر کربلا'],['مأمون','امام را به خراسان آورد']];
+const R=mix([0,1,2,3]).map((p,i)=>{const e=el(P[p][1],.26,.15+i*.21,'zone');e.id_=p;return e});
+const L=mix([0,1,2,3]).map((p,i)=>{const e=el(P[p][0],.74,.15+i*.21,'zone');e.id_=p;return e});
+R.forEach(r=>{drag(r,x=>{put(r,x,r.y);const l=line(r.x,r.y);l.to(x,r.y);l.remove()},()=>{const l=L.find(e=>near(e,r,60));if(l&&l.id_==r.id_){ok()}else bad()})})}
+
+function balloons(){need=4;const order=['فروبرنده','خشم','است','مهربان'];const res=el('کاظم یعنی: …',.5,.9,'zone');
+const B=mix([...order,'دانش','سخن']).map((w,i)=>{const e=el('🎈<br>'+w,.2+(i%3)*.3,.3+(i>2)*.3);e.onpointerdown=()=>{if(locked||!e.isConnected)return;if(w==order[got]){e.remove();res.textContent='کاظم یعنی: '+order.slice(0,got+1).join(' ');ok()}else bad()};return e});
+loop(t=>B.forEach((e,i)=>put(e,(.2+(i%3)*.3)*W+Math.sin(t+i)*18,(.22+(i>2)*.36)*H+Math.sin(t*1.7+i*2)*H*.1)))}
+
+function dove(){need=1;const D=mix([['با احترام<br>خواهش کنیم',1],['با فریاد<br>اعتراض کنیم',0],['صدای خود را<br>بلند کنیم',0],['دیگر سلام<br>نکنیم',0]]);
+const T=D.map((d,i)=>el('🚪<br><small>'+d[0]+'</small>',.125+i*.25,.2));T.forEach(e=>{e.style.whiteSpace='normal';e.style.width=W*.23+'px';e.style.padding='5px'});
+const bar=el('',.5,.72,'zone');bar.style.width='80%';const d=el('🕊️',.5,.57,'big');let p=0,fly=0;
+btn('🕊️ پرواز',()=>{if(fly||locked)return;fly=1;const i=Math.min(3,p*4|0),a=T[i];d.style.transition='.8s';put(d,a.x,a.y);tone(700,.5,.15);const g=gen;setTimeout(()=>{if(g!=gen)return;if(D[i][1])ok();else{bad();d.style.transition='';put(d,W/2,H*.57);fly=0}},850)});
+loop(t=>{if(fly)return;p=(Math.sin(t*1.8)+1)/2.001;const i=p*4|0;bar.innerHTML='<span dir="ltr" style="display:block;text-align:left">'+'▮'.repeat(1+(p*20|0))+'</span>';T.forEach((e,j)=>e.style.filter=j==i?'drop-shadow(0 0 12px #4dffe1) brightness(1.15)':'');d.style.rotate=(p-.5)*40+'deg'})}
+
+function judge(){need=4;const q=mix([['خورشیدگرفتگی به خاطر درگذشت ابراهیم رخ داد.',0],['آرامگاه دِعبِل در شهر مشهد است.',0],['اگر آب ضرر داشته باشد، تیمم می‌کنیم.',1],['کسی که همسایه از آزارش در امان نیست، مؤمن نیست.',1]]);let e=null,cur;
+const press=v=>{if(!e||locked)return;if(v==cur[1]){e.remove();e=null;ok()}else{bad();e.remove();q.unshift(cur);e=null}};
+btn('✅ صحیح',()=>press(1));A.lastChild.style.marginLeft='5px';btn('❌ غلط',()=>press(0));A.lastChild.style.marginLeft='-155px';
+loop(()=>{if(!e){cur=q.pop();if(!cur)return;e=el('☄️ '+cur[0],.5,.05);e.style.whiteSpace='normal';e.style.width='80%'}put(e,W/2,e.y+H/900);if(e.y>H*.76){bad();e.remove();q.unshift(cur);e=null}})}
+
+function start(){gen++;got=0;hp=3;locked=false;base=score;need=3;scene();hud();$('#q').textContent=L[lv][0];L[lv][1]()}
+</script>
+</body>
+</html>
